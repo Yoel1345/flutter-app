@@ -1,0 +1,82 @@
+{
+    "logs": [
+        {
+            "outputFile": "io.flutter.plugins.videoplayer.video_player_android-release-27:/values-kk/values-kk.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Yoel\\.gradle\\caches\\8.14\\transforms\\8fce4b6817afdbcb773f05070652658e\\transformed\\core-1.13.1\\res\\values-kk\\values-kk.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,150,252,354,457,561,658,769",
+                        "endColumns": "94,101,101,102,103,96,110,100",
+                        "endOffsets": "145,247,349,452,556,653,764,865"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6,7,8,18",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,150,252,354,457,561,658,1478",
+                        "endColumns": "94,101,101,102,103,96,110,100",
+                        "endOffsets": "145,247,349,452,556,653,764,1574"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\Yoel\\.gradle\\caches\\8.14\\transforms\\cdbc380e944635ac83f84dcb9d9d5403\\transformed\\media3-exoplayer-1.9.2\\res\\values-kk\\values-kk.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9,10",
+                        "startColumns": "4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,120,184,257,321,406,493,590,686",
+                        "endColumns": "64,63,72,63,84,86,96,95,77",
+                        "endOffsets": "115,179,252,316,401,488,585,681,759"
+                    },
+                    "to": {
+                        "startLines": "9,10,11,12,13,14,15,16,17",
+                        "startColumns": "4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "769,834,898,971,1035,1120,1207,1304,1400",
+                        "endColumns": "64,63,72,63,84,86,96,95,77",
+                        "endOffsets": "829,893,966,1030,1115,1202,1299,1395,1473"
+                    }
+                }
+            ]
+        },
+        {
+            "outputFile": "io.flutter.plugins.videoplayer.video_player_android-mergeReleaseResources-25:/values-kk/values-kk.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Yoel\\.gradle\\caches\\8.14\\transforms\\8fce4b6817afdbcb773f05070652658e\\transformed\\core-1.13.1\\res\\values-kk\\values-kk.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,150,252,354,457,561,658,769",
+                        "endColumns": "94,101,101,102,103,96,110,100",
+                        "endOffsets": "145,247,349,452,556,653,764,865"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6,7,8,18",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,150,252,354,457,561,658,1478",
+                        "endColumns": "94,101,101,102,103,96,110,100",
+                        "endOffsets": "145,247,349,452,556,653,764,1574"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\Yoel\\.gradle\\caches\\8.14\\transforms\\cdbc380e944635ac83f84dcb9d9d5403\\transformed\\media3-exoplayer-1.9.2\\res\\values-kk\\values-kk.xml",
+                    "from": {
+                        "startLines": "2,3,4,5,6,7,8,9,10",
+                        "startColumns": "4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,120,184,257,321,406,493,590,686",
+                        "endColumns": "64,63,72,63,84,86,96,95,77",
+                        "endOffsets": "115,179,252,316,401,488,585,681,759"
+                    },
+                    "to": {
+                        "startLines": "9,10,11,12,13,14,15,16,17",
+                        "startColumns": "4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "769,834,898,971,1035,1120,1207,1304,1400",
+                        "endColumns": "64,63,72,63,84,86,96,95,77",
+                        "endOffsets": "829,893,966,1030,1115,1202,1299,1395,1473"
+                    }
+                }
+            ]
+        }
+    ]
+}
